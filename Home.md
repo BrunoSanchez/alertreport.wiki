@@ -1,4 +1,4 @@
-Welcome to the alertreport wiki!
+Welcome to the **alertreport** wiki!
 
 This project is about a tool for astronomers, 
 the basic idea is reporting targets for observation given a initial map in the sky.
